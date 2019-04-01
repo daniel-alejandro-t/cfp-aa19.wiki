@@ -1,2 +1,2 @@
 ## Los pasos para crear un: 
-![](https://images.pexels.com/photos/67636/rose-blue-flower-rose-blooms-67636.jpeg)
+![](https://github.com/daniel-alejandro-t/cfp-aa19/blob/master/imagen-git.jpeg)
