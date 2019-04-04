@@ -9,7 +9,7 @@ Todo cambio realizado en nuestro código debe ir asociado al nombre y al correo 
 Como primer paso se le especifica a git nuestro nombre así como nuestro correo con los siguientes comandos:
 
 git config --global user.name "Daniel T"
-git config --global user.email danieltinizaray@gmail.com
+git config --global user.email danielt@gmail.com
 
 Estos comandos no nos retornan nada.
 Como funcionan los repositorios
